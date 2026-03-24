@@ -1,0 +1,60 @@
+<!-- ============================================================
+     BLOCK 1 — HEADER
+     MyRecipenest | Sticky header: Top bar + Logo + Nav + Search
+     ============================================================ -->
+
+<!-- wp:group {"tagName":"header","className":"site-header","style":{"color":{"background":"#ffffff"},"spacing":{"padding":{"top":"0","bottom":"0","left":"0","right":"0"}}},"layout":{"type":"default"}} -->
+<header class="wp-block-group site-header" style="background-color:#ffffff">
+
+  <!-- ── TOP BAR ── -->
+  <!-- wp:group {"className":"header-top-bar","style":{"color":{"background":"#1E120A","text":"#C4B5AD"},"spacing":{"padding":{"top":"var:preset|spacing|xs","bottom":"var:preset|spacing|xs","left":"var:preset|spacing|lg","right":"var:preset|spacing|lg"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
+  <div class="wp-block-group header-top-bar" style="background-color:#1E120A;color:#C4B5AD;padding-top:var(--wp--preset--spacing--xs);padding-bottom:var(--wp--preset--spacing--xs);padding-left:var(--wp--preset--spacing--lg);padding-right:var(--wp--preset--spacing--lg)">
+
+    <!-- wp:paragraph {"style":{"typography":{"fontSize":"0.8rem","letterSpacing":"0.03em"},"color":{"text":"#C4B5AD"}}} -->
+    <p style="font-size:0.8rem;letter-spacing:0.03em;color:#C4B5AD">Easy &amp; Delicious Recipes for Every Table</p>
+    <!-- /wp:paragraph -->
+
+    <!-- wp:social-links {"iconColor":"#C4B5AD","iconColorValue":"#C4B5AD","iconBackgroundColor":"transparent","iconBackgroundColorValue":"transparent","size":"has-small-icon-size","className":"header-social","style":{"spacing":{"blockGap":{"top":"0.25rem","left":"0.25rem"}}}} -->
+    <ul class="wp-block-social-links has-small-icon-size header-social">
+      <!-- wp:social-link {"url":"https://instagram.com/myrecipenest","service":"instagram","label":"Instagram"} /-->
+      <!-- wp:social-link {"url":"https://pinterest.com/myrecipenest","service":"pinterest","label":"Pinterest"} /-->
+      <!-- wp:social-link {"url":"https://facebook.com/myrecipenest","service":"facebook","label":"Facebook"} /-->
+      <!-- wp:social-link {"url":"https://youtube.com/@myrecipenest","service":"youtube","label":"YouTube"} /-->
+    </ul>
+    <!-- /wp:social-links -->
+
+  </div>
+  <!-- /wp:group -->
+
+  <!-- ── MAIN HEADER ROW ── -->
+  <!-- wp:group {"className":"header-main","style":{"color":{"background":"#ffffff"},"spacing":{"padding":{"top":"1rem","bottom":"1rem","left":"2rem","right":"2rem"}},"border":{"bottom":{"color":"#EAD8CB","width":"1px"}}},"layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
+  <div class="wp-block-group header-main" style="background-color:#ffffff;border-bottom:1px solid #EAD8CB;padding-top:1rem;padding-bottom:1rem;padding-left:2rem;padding-right:2rem">
+
+    <!-- LOGO / SITE TITLE -->
+    <!-- wp:site-title {"style":{"typography":{"fontFamily":"var(--wp--preset--font-family--playfair)","fontSize":"1.7rem","fontWeight":"700","letterSpacing":"-0.02em"},"color":{"text":"#2D1B0E"},"elements":{"link":{"color":{"text":"#2D1B0E"},":hover":{"color":{"text":"#D4500A"}}}}}} /-->
+
+    <!-- PRIMARY NAVIGATION -->
+    <!-- wp:navigation {"className":"header-nav","overlayMenu":"mobile","style":{"typography":{"fontSize":"0.88rem","fontWeight":"600"},"color":{"text":"#2D1B0E"},"spacing":{"blockGap":"0.25rem"}}} -->
+      <!-- wp:navigation-link {"label":"Home","url":"/"} /-->
+      <!-- wp:navigation-link {"label":"Recipes","url":"/recipes/"} /-->
+      <!-- wp:navigation-submenu {"label":"By Category","url":"#"} -->
+        <!-- wp:navigation-link {"label":"🍳 Breakfast","url":"/category/breakfast/"} /-->
+        <!-- wp:navigation-link {"label":"🥗 Lunch","url":"/category/lunch/"} /-->
+        <!-- wp:navigation-link {"label":"🍝 Dinner","url":"/category/dinner/"} /-->
+        <!-- wp:navigation-link {"label":"🍰 Desserts","url":"/category/desserts/"} /-->
+        <!-- wp:navigation-link {"label":"🥪 Snacks","url":"/category/snacks/"} /-->
+        <!-- wp:navigation-link {"label":"🥤 Drinks","url":"/category/drinks/"} /-->
+        <!-- wp:navigation-link {"label":"🌮 Quick Meals","url":"/category/quick-meals/"} /-->
+      <!-- /wp:navigation-submenu -->
+      <!-- wp:navigation-link {"label":"About","url":"/about/"} /-->
+      <!-- wp:navigation-link {"label":"Contact","url":"/contact/"} /-->
+    <!-- /wp:navigation -->
+
+    <!-- SEARCH BAR -->
+    <!-- wp:search {"label":"Search Recipes","showLabel":false,"placeholder":"Search recipes…","buttonText":"Go","buttonPosition":"button-inside","buttonUseIcon":true,"className":"header-search","style":{"border":{"radius":"50px","color":"#EAD8CB","width":"1.5px"},"color":{"background":"#FFFAF5"},"typography":{"fontSize":"0.875rem"}}} /-->
+
+  </div>
+  <!-- /wp:group -->
+
+</header>
+<!-- /wp:group -->

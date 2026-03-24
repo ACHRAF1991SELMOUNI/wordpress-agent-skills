@@ -1,0 +1,102 @@
+<!-- ============================================================
+     SINGLE RECIPE POST TEMPLATE — MyRecipenest
+     ============================================================ -->
+
+<!-- wp:template-part {"slug":"header","tagName":"header","theme":"myrecipenest"} /-->
+
+<!-- wp:group {"tagName":"main","layout":{"type":"constrained","contentSize":"780px"},"style":{"spacing":{"padding":{"top":"3rem","bottom":"3rem","left":"1.5rem","right":"1.5rem"}}}} -->
+<main class="wp-block-group" style="padding-top:3rem;padding-bottom:3rem">
+
+  <!-- POST CATEGORY -->
+  <!-- wp:post-terms {"term":"category","style":{"typography":{"fontSize":"0.75rem","fontWeight":"700","letterSpacing":"0.1em","textTransform":"uppercase"},"color":{"text":"#D4500A"},"spacing":{"margin":{"bottom":"0.5rem"}}}} /-->
+
+  <!-- POST TITLE -->
+  <!-- wp:post-title {"level":1,"style":{"typography":{"fontFamily":"var(--wp--preset--font-family--playfair)","fontWeight":"700","lineHeight":"1.2"},"color":{"text":"#2D1B0E"},"spacing":{"margin":{"bottom":"1rem"}}}} /-->
+
+  <!-- POST META -->
+  <!-- wp:group {"layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"center"},"style":{"spacing":{"margin":{"bottom":"2rem"},"blockGap":"1rem"},"typography":{"fontSize":"0.875rem"},"color":{"text":"#9A7D6B"}}} -->
+  <div class="wp-block-group" style="display:flex;flex-wrap:wrap;gap:1rem;font-size:0.875rem;color:#9A7D6B;margin-bottom:2rem">
+    <!-- wp:post-author {"showAvatar":false,"byline":"By","style":{"color":{"text":"#9A7D6B"}}} /-->
+    <!-- wp:post-date {"format":"F j, Y","style":{"color":{"text":"#9A7D6B"}}} /-->
+  </div>
+  <!-- /wp:group -->
+
+  <!-- FEATURED IMAGE -->
+  <!-- wp:post-featured-image {"isLink":false,"aspectRatio":"16/9","align":"wide","style":{"border":{"radius":"16px"},"spacing":{"margin":{"bottom":"2.5rem"}}}} /-->
+
+  <!-- POST CONTENT -->
+  <!-- wp:post-content {"layout":{"type":"constrained"}} /-->
+
+  <!-- POST TAGS -->
+  <!-- wp:group {"style":{"spacing":{"margin":{"top":"3rem","bottom":"0"},"padding":{"top":"1.5rem"}},"border":{"top":{"color":"#EAD8CB","width":"1px"}}}} -->
+  <div class="wp-block-group" style="margin-top:3rem;padding-top:1.5rem;border-top:1px solid #EAD8CB">
+    <!-- wp:post-terms {"term":"post_tag","prefix":"Tags: ","style":{"typography":{"fontSize":"0.875rem"},"color":{"text":"#6B4F3A"}}} /-->
+  </div>
+  <!-- /wp:group -->
+
+  <!-- COMMENTS -->
+  <!-- wp:comments -->
+  <div class="wp-block-comments">
+    <!-- wp:comments-title /-->
+    <!-- wp:comment-template -->
+      <!-- wp:columns -->
+      <div class="wp-block-columns">
+        <!-- wp:column {"width":"40px"} -->
+        <div class="wp-block-column" style="flex-basis:40px">
+          <!-- wp:avatar {"size":40,"style":{"border":{"radius":"50%"}}} /-->
+        </div>
+        <!-- /wp:column -->
+        <!-- wp:column -->
+        <div class="wp-block-column">
+          <!-- wp:comment-author-name /-->
+          <!-- wp:comment-date /-->
+          <!-- wp:comment-content /-->
+          <!-- wp:comment-reply-link /-->
+          <!-- wp:comment-edit-link /-->
+        </div>
+        <!-- /wp:column -->
+      </div>
+      <!-- /wp:columns -->
+    <!-- /wp:comment-template -->
+    <!-- wp:comments-pagination -->
+      <!-- wp:comments-pagination-previous /-->
+      <!-- wp:comments-pagination-numbers /-->
+      <!-- wp:comments-pagination-next /-->
+    <!-- /wp:comments-pagination -->
+    <!-- wp:post-comments-form /-->
+  </div>
+  <!-- /wp:comments -->
+
+</main>
+<!-- /wp:group -->
+
+<!-- RELATED RECIPES SECTION -->
+<!-- wp:group {"align":"full","style":{"color":{"background":"#FFFAF5"},"spacing":{"padding":{"top":"3rem","bottom":"3rem","left":"2rem","right":"2rem"}}},"layout":{"type":"constrained","contentSize":"1200px"}} -->
+<div class="wp-block-group alignfull" style="background-color:#FFFAF5;padding:3rem 2rem">
+
+  <!-- wp:heading {"level":2,"textAlign":"center","style":{"typography":{"fontFamily":"var(--wp--preset--font-family--playfair)","fontWeight":"700","fontSize":"2rem"},"color":{"text":"#2D1B0E"},"spacing":{"margin":{"bottom":"2rem"}}}} -->
+  <h2 class="wp-block-heading has-text-align-center" style="font-family:var(--wp--preset--font-family--playfair);font-weight:700;font-size:2rem;color:#2D1B0E;margin-bottom:2rem">You Might Also Like</h2>
+  <!-- /wp:heading -->
+
+  <!-- wp:query {"queryId":2,"query":{"perPage":3,"postType":"post","order":"rand","inherit":false}} -->
+  <div class="wp-block-query">
+    <!-- wp:post-template {"layout":{"type":"grid","columnCount":3}} -->
+      <!-- wp:group {"className":"recipe-card","style":{"color":{"background":"#ffffff"},"border":{"radius":"12px"},"spacing":{"padding":{"top":"0","bottom":"0","left":"0","right":"0"}}}} -->
+      <div class="wp-block-group recipe-card" style="background:#fff;border-radius:12px;overflow:hidden">
+        <!-- wp:post-featured-image {"isLink":true,"aspectRatio":"4/3"} /-->
+        <!-- wp:group {"style":{"spacing":{"padding":{"top":"1.25rem","bottom":"1.25rem","left":"1.25rem","right":"1.25rem"}}}} -->
+        <div class="wp-block-group" style="padding:1.25rem">
+          <!-- wp:post-terms {"term":"category","style":{"typography":{"fontSize":"0.72rem","fontWeight":"700","letterSpacing":"0.1em","textTransform":"uppercase"},"color":{"text":"#D4500A"}}} /-->
+          <!-- wp:post-title {"isLink":true,"level":3,"style":{"typography":{"fontFamily":"var(--wp--preset--font-family--playfair)","fontSize":"1.1rem","fontWeight":"700"},"color":{"text":"#2D1B0E"}}} /-->
+        </div>
+        <!-- /wp:group -->
+      </div>
+      <!-- /wp:group -->
+    <!-- /wp:post-template -->
+  </div>
+  <!-- /wp:query -->
+
+</div>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer","theme":"myrecipenest"} /-->
