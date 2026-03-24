@@ -1,0 +1,30 @@
+<!-- ============================================================
+     HOMEPAGE TEMPLATE — MyRecipenest
+     Combines: Header + Hero + Categories + Recipe Grid +
+               Featured Recipe + Newsletter + Footer
+     ============================================================ -->
+
+<!-- wp:template-part {"slug":"header","tagName":"header","theme":"myrecipenest"} /-->
+
+<!-- wp:group {"tagName":"main","style":{"spacing":{"padding":{"top":"0","bottom":"0"}}},"layout":{"type":"default"}} -->
+<main class="wp-block-group">
+
+  <!-- BLOCK 2: HERO -->
+  <!-- wp:pattern {"slug":"myrecipenest/hero"} /-->
+
+  <!-- BLOCK 3: CATEGORIES -->
+  <!-- wp:pattern {"slug":"myrecipenest/categories"} /-->
+
+  <!-- BLOCK 4: LATEST RECIPES GRID -->
+  <!-- wp:pattern {"slug":"myrecipenest/recipe-grid"} /-->
+
+  <!-- BLOCK 5: FEATURED RECIPE -->
+  <!-- wp:pattern {"slug":"myrecipenest/featured-recipe"} /-->
+
+  <!-- BLOCK 6: NEWSLETTER -->
+  <!-- wp:pattern {"slug":"myrecipenest/newsletter"} /-->
+
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer","theme":"myrecipenest"} /-->
